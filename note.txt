@@ -1,0 +1,51 @@
+- install node
+- node -v
+
+//create react project using vite
+- npm create vite@latest bnsmatch -- --template react cd bnsmatch
+// run project
+- cd bnsmatch
+- npm install
+- npm run dev
+
+/ install react router 
+- npm install react-router-dom
+
+// install tailwind css
+- npm install tailwindcss @tailwindcss/vite
+// install react icons
+- npm install react-icons
+
+//its seperate icon library
+-npm i lucide-react
+
+// inside vite.config file
+import tailwindcss from '@tailwindcss/vite'
+export default defineConfig({
+  plugins: [
+    tailwindcss(),
+  ],
+})
+// inside css file - @import "tailwindcss";
+
+
+/*********APP.jsx file ******/
+// import { useState } from 'react'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
+// import './App.css'
+
+// function App() {
+//   const [count, setCount] = useState(0)
+
+//   return (
+//     <>
+//       <div>
+//       <h1 className="text-3xl font-bold underline">Hi this my BnSMatch app</h1>
+//       </div>
+//     </>
+//   )
+// }
+
+// export default App
+
